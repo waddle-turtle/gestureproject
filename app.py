@@ -19,7 +19,7 @@ ARDUINO_BAUD_RATE = 9600
 # 測試模式：未接 Arduino 也能推進劇本；正式演出改 False
 SIMULATION_MODE = False
 # 影像鏡像：若辨識左右手相反，切換 True/False 再測試
-VIDEO_MIRROR = False
+VIDEO_MIRROR = True
 arduino = None
 serial_lock = threading.Lock()
 def connect_arduino():
